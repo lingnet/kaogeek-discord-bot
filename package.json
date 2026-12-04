@@ -24,7 +24,7 @@
     "discord.js": "14.11.0",
     "dotenv": "16.0.3",
     "glob": "^10.2.4",
-    "zod": "3.21.4"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@trivago/prettier-plugin-sort-imports": "4.1.1",
